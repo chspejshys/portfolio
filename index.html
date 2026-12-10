@@ -67,6 +67,8 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:5
 .spiral .sq.c{fill:color-mix(in srgb,var(--coral) 14%,transparent)}
 .spiral .curve{fill:none;stroke:var(--coral);stroke-width:.09;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 3.2s .3s ease forwards}
 @keyframes draw{to{stroke-dashoffset:0}}
+.hero figure{position:relative}
+.avatar{position:absolute;left:26.1%;top:40.9%;width:33.3%;aspect-ratio:1;border-radius:50%;object-fit:cover;object-position:50% 20%;background:#fff;border:3px solid var(--card);box-shadow:0 8px 24px rgba(0,0,0,.12)}
 .cap{font-size:12px;color:var(--muted);text-align:center;margin-top:8px;font-family:var(--serif)}
 
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:48px}
@@ -216,6 +218,7 @@ footer{padding:44px 0 60px;text-align:center;color:var(--muted);font-size:14px}
         <rect class="sq c" x="9" y="5" width="1" height="1"/>
         <path class="curve" pathLength="1" d="M0 8 A8 8 0 0 1 8 0 A5 5 0 0 1 13 5 A3 3 0 0 1 10 8 A2 2 0 0 1 8 6 A1 1 0 0 1 9 5 A1 1 0 0 1 10 6"/>
       </svg>
+      <img class="avatar" src="images/profile.png" alt="태블릿을 든 체험수학해설강사 캐릭터 일러스트">
       <figcaption class="cap">1 · 1 · 2 · 3 · 5 · 8 — 일상 속에 숨어 있는 수학</figcaption>
     </figure>
   </div>
