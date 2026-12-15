@@ -61,12 +61,12 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:5
 .btn.fill{background:var(--ink);color:var(--bg)}
 .btn:hover{transform:translateY(-2px)}
 .photo{display:flex;justify-content:center}
-.avatar{display:block;width:100%;max-width:300px;aspect-ratio:1;border-radius:50%;object-fit:cover;object-position:50% 15%;background:#fff;border:6px solid var(--card);box-shadow:0 0 0 2px var(--line),0 14px 36px rgba(0,0,0,.14)}
+.avatar{display:block;width:100%;max-width:300px;aspect-ratio:1;border-radius:28px;transform:scaleX(-1);object-fit:cover;object-position:50% 15%;background:#fff;border:6px solid var(--card);box-shadow:0 0 0 2px var(--line),0 14px 36px rgba(0,0,0,.14)}
 
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:48px}
 .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
-.stat b{font-family:var(--serif);font-size:34px;color:var(--teal);line-height:1.1;display:block}
-.stat span{font-size:14px;color:var(--muted)}
+.stat{display:flex;align-items:center}
+.stat span{font-family:var(--serif);font-weight:700;font-size:clamp(17px,2.1vw,22px);line-height:1.5;color:var(--teal)}
 
 /* sections */
 section{padding:72px 0}
@@ -80,8 +80,7 @@ section.alt{background:var(--bg2)}
 .chapters{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .chap{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px 24px;position:relative}
 .chap .n{font-family:var(--serif);font-size:44px;font-weight:900;color:var(--mustard);line-height:1}
-.chap h3{font-size:19px;margin:10px 0 10px}
-.chap p{font-size:15px;color:var(--muted)}
+.chap h3{font-size:19px;margin:10px 0 0}
 blockquote{margin-top:28px;padding:22px 26px;border-left:4px solid var(--coral);background:var(--card);border-radius:0 14px 14px 0;font-family:var(--serif);font-size:18px}
 blockquote cite{display:block;font-family:var(--sans);font-style:normal;font-size:13px;color:var(--muted);margin-top:6px}
 
@@ -118,7 +117,6 @@ blockquote cite{display:block;font-family:var(--sans);font-style:normal;font-siz
 .cert small{display:block;color:var(--muted);font-size:13px;line-height:1.6}
 .sub{font-family:var(--serif);font-size:17px;margin:34px 0 14px}
 .edu .row{display:flex;gap:18px;align-items:baseline}
-.edu .row .d{flex:none;width:92px;font-family:var(--serif);font-weight:700;color:var(--teal)}
 
 /* AI */
 .ai-box{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:stretch}
@@ -155,8 +153,8 @@ footer{padding:44px 0 60px;text-align:center;color:var(--muted);font-size:14px}
   .hero{padding:44px 0 36px}
   .hero .wrap,.two,.ai-box{grid-template-columns:1fr}
   .chapters,.vision ul{grid-template-columns:1fr}
-  .stats{grid-template-columns:repeat(3,1fr);gap:8px}
-  .stat{padding:14px 12px}.stat b{font-size:26px}.stat span{font-size:12px}
+  .stats{grid-template-columns:1fr;gap:10px}
+  .stat{padding:14px 18px}.stat span{font-size:18px}
   .avatar{max-width:240px}
   section{padding:52px 0}
   .links{display:none}
@@ -205,9 +203,9 @@ footer{padding:44px 0 60px;text-align:center;color:var(--muted);font-size:14px}
   </div>
   <div class="wrap" style="display:block">
     <div class="stats">
-      <div class="stat"><b>7년+</b><span>진주수학체험센터 근무<br>(2019.3 ~ 현재)</span></div>
-      <div class="stat"><b>7개</b><span>교사·지도사·상담사<br>자격증</span></div>
-      <div class="stat"><b>4개교</b><span>기간제교사 및<br>방과후 강사 경력</span></div>
+      <div class="stat"><span>진주수학체험센터 근무<br>(2019.3 ~ 현재)</span></div>
+      <div class="stat"><span>교사·지도사·상담사 자격증<br>디지털 배지 소지</span></div>
+      <div class="stat"><span>기간제교사 및<br>방과후 강사 경력</span></div>
     </div>
   </div>
 </header>
@@ -217,23 +215,20 @@ footer{padding:44px 0 60px;text-align:center;color:var(--muted);font-size:14px}
     <div class="sec-head rv">
       <div class="no">01 — STORY</div>
       <h2>“왜 수학을 배워야 해요?”에서 시작된 여정</h2>
-      <p>교단에서 받은 이 질문에 명쾌한 답을 주지 못했던 아쉬움이, 지금의 수업을 만든 출발점입니다.</p>
+      <p style="max-width:none">교단에서 받은 이 질문에 명쾌한 답을 주지 못했던 아쉬움이, 지금의 수업을 만든 출발점입니다.</p>
     </div>
     <div class="chapters">
       <article class="chap rv">
         <div class="n">1</div>
         <h3>교단에서 던진 질문</h3>
-        <p>기간제교사로 문과·이과 학생들을 지도하며 수능 전략으로 수학의 중요성을 설명했지만, 학생들의 “왜?”에는 답하기 어려웠습니다. 중학교의 창의적 재량수업에서 생활 수학을 가르치며 일상과 연결된 수학에 학생들이 흥미를 보이는 모습을 보았습니다.</p>
       </article>
       <article class="chap rv">
         <div class="n">2</div>
         <h3>대학원에서의 탐구</h3>
-        <p>일시적인 수업의 한계가 아쉬워 대학원(수학교육과)에 진학했습니다. 교수님, 동료 선생님들과 수학 교수·학습 방법을 함께 고민하며 교육적 역량을 키웠고, 입시 중심의 교과 지도만으로는 한계가 있음을 확인했습니다.</p>
       </article>
       <article class="chap rv">
         <div class="n">3</div>
         <h3>체험 속에서 찾은 실마리</h3>
-        <p>진주수학체험센터에서 수학을 직접 만지고 체험하며 흥미와 호기심을 키우는 학생들을 만났습니다. 오랫동안 찾던 답의 실마리가 바로 ‘체험’에 있음을 알게 되었고, 새로운 가능성을 보았습니다.</p>
       </article>
     </div>
     <blockquote class="rv">“가장 중요한 것은 눈에 보이지 않아.”
@@ -250,10 +245,10 @@ footer{padding:44px 0 60px;text-align:center;color:var(--muted);font-size:14px}
       <p>2019년 첫걸음부터 2027년의 계획까지.</p>
     </div>
     <div class="tl">
-      <div class="it rv"><div class="yr">2019</div><h3>체험탐구수학의 기반을 다지다</h3><p>체험수학해설사로 첫 근무를 시작하며 학생들과 함께 체험수학을 경험하고 익혔습니다.</p></div>
-      <div class="it rv"><div class="yr">2020</div><h3>위기를 기회로, 새로운 시도</h3><p>코로나로 대면 수업이 어려워지자 동영상과 온라인 꾸러미를 제작하고, 학교로 찾아가는 수학 프로그램을 운영하며 학습자를 위한 다양한 방식을 시도했습니다.</p></div>
-      <div class="it rv"><div class="yr">2021 – 2026</div><h3>프로그램 운영과 연구를 함께</h3><p>학교·가족 프로그램을 운영하는 한편, 동료 강사 선생님들과 연구하며 체험프로그램의 내실을 다지고 체험탐구수학 역량을 높였습니다.</p></div>
-      <div class="it rv"><div class="yr">2026</div><h3>AI 교육 역량을 더하다</h3><p>인공지능이 교육과 일상으로 빠르게 확산되는 흐름 속에서 AI 교육 활용 역량을 키워 한국지능정보사회진흥원 ‘AI디지털튜터’ 자격을 취득했습니다.</p></div>
+      <div class="it rv"><div class="yr">2019</div><h3>체험탐구수학의 기반을 다지다</h3></div>
+      <div class="it rv"><div class="yr">2020</div><h3>위기를 기회로, 새로운 시도</h3><p>온라인 동영상 제작, 온라인 꾸러미 제작, 찾아가는 수학 프로그램 운영</p></div>
+      <div class="it rv"><div class="yr">2021 – 2026</div><h3>프로그램 운영과 연구를 함께</h3><p>학교·가족 프로그램을 연구하며 체험프로그램의 내실을 다지고 체험탐구수학 역량을 높였습니다.</p></div>
+      <div class="it rv"><div class="yr">2026</div><h3>AI 교육 역량을 더하다</h3><p>인공지능이 교육과 일상으로 빠르게 확산되는 흐름 속에서 AI 교육 활용 역량을 키워<br>‘AI디지털튜터’ 자격과 ‘디지털 배지’를 취득했습니다.</p></div>
       <div class="it now rv"><div class="yr">2027 · 앞으로</div><h3>교육과정과 연계한 체험·탐구 수업 연구</h3><p>체험·탐구 중심 수업을 더욱 깊이 연구하며 진주수학체험센터와 함께 성장하겠습니다.</p></div>
     </div>
   </div>
@@ -268,15 +263,16 @@ footer{padding:44px 0 60px;text-align:center;color:var(--muted);font-size:14px}
     <div class="two">
       <div class="panel rv">
         <h3><i></i>체험수학 · 진주수학체험센터</h3>
-        <div class="row"><b>경남수학문화관 진주수학체험센터<span class="tag">현재</span></b><span>체험수학해설강사</span><em>2020.3.1 ~ 현재</em></div>
-        <div class="row"><b>진주수학체험센터</b><span>체험수학해설사</span><em>2019.3.1 ~ 2020.2.29</em></div>
+        <div class="row"><b>경남수학문화관 진주수학체험센터<span class="tag">현재</span></b><span>체험수학해설강사</span><em>2020년 ~ 현재</em></div>
+        <div class="row"><b>진주수학체험센터</b><span>체험수학해설사</span><em>2019년 ~ 2020년</em></div>
       </div>
       <div class="panel sch rv">
         <h3><i></i>학교 현장</h3>
-        <div class="row"><b>진주동중학교</b><span>방과후 강사</span><em>2025.11.3 ~ 2025.12.31</em></div>
-        <div class="row"><b>전주제일고</b><span>기간제교사</span><em>2011.3.1 ~ 2012.8.30</em></div>
-        <div class="row"><b>성심여자중학교</b><span>기간제교사</span><em>2009.8.24 ~ 2011.2.28</em></div>
-        <div class="row"><b>정읍여자고등학교</b><span>기간제교사</span><em>2009.4.20 ~ 2009.7.17</em></div>
+        <div class="row"><b>진주여자중학교</b><em>2026년</em></div>
+        <div class="row"><b>진주동중학교</b><em>2025년</em></div>
+        <div class="row"><b>전주제일고</b><em>2011년 ~ 2012년</em></div>
+        <div class="row"><b>성심여자중학교</b><em>2009년 ~ 2011년</em></div>
+        <div class="row"><b>정읍여자고등학교</b><em>2009년</em></div>
       </div>
     </div>
   </div>
@@ -291,24 +287,23 @@ footer{padding:44px 0 60px;text-align:center;color:var(--muted);font-size:14px}
 
     <div class="panel edu rv" style="padding-bottom:12px">
       <h3><i></i>학력</h3>
-      <div class="row"><span class="d">2012.2</span><div><b>전북대학교 교육대학원 수학교육과 졸업</b></div></div>
-      <div class="row"><span class="d">2006.2</span><div><b>전북대학교 자연과학대학 수학과 졸업</b></div></div>
-      <div class="row"><span class="d">2001.2</span><div><b>전주 기전여자고등학교 졸업</b></div></div>
+      <div class="row"><div><b>전북대학교 교육대학원 수학교육과 졸업</b></div></div>
+      <div class="row"><div><b>전북대학교 자연과학대학 수학과 졸업</b></div></div>
     </div>
 
     <h3 class="sub rv">교사 자격증</h3>
     <div class="certs">
-      <div class="cert rv"><b>2급 정교사 (수학)</b><small>제20470호 · 2006.2.22<br>전북대학교</small></div>
-      <div class="cert rv"><b>2급 정교사 (심리학)</b><small>제20471호 · 2006.2.22<br>전북대학교</small></div>
+      <div class="cert rv"><b>2급 정교사 (수학)</b><small>전북대학교</small></div>
+      <div class="cert rv"><b>2급 정교사 (심리학)</b><small>전북대학교</small></div>
     </div>
 
     <h3 class="sub rv">수학 및 학생지도 관련 자격증</h3>
     <div class="certs">
-      <div class="cert ai rv"><b>AI디지털튜터</b><small>2026-0792 · 2026.8.11<br>한국지능정보사회진흥원</small></div>
-      <div class="cert rv"><b>창의수학지도사 (1급)</b><small>KS21-9613-1618 · 2021.2.3<br>한국전문지도사협회</small></div>
-      <div class="cert rv"><b>코딩지도사 (1급)</b><small>KS21-9614-1686 · 2021.4.13<br>한국전문지도사협회</small></div>
-      <div class="cert rv"><b>자기주도학습코치상담사</b><small>2018-005355 · 2026.2.3<br>한국교육인증평가원</small></div>
-      <div class="cert rv"><b>청소년심리상담사</b><small>2022-000424 · 2026.2.22<br>한국심리교육협회</small></div>
+      <div class="cert ai rv"><b>AI디지털튜터</b><small>한국지능정보사회진흥원</small></div>
+      <div class="cert rv"><b>창의수학지도사 (1급)</b><small>한국전문지도사협회</small></div>
+      <div class="cert rv"><b>코딩지도사 (1급)</b><small>한국전문지도사협회</small></div>
+      <div class="cert rv"><b>자기주도학습코치상담사</b><small>한국교육인증평가원</small></div>
+      <div class="cert rv"><b>청소년심리상담사</b><small>한국심리교육협회</small></div>
     </div>
   </div>
 </section>
